@@ -1,6 +1,8 @@
 
-questions = ["What is your real first name? ", "What is the name of our cat? ", "How many kids do you have? ", "Out of 10, How much does your son love you? ", "True or False: You work at home. "]
-answers = ["tracy", "charlie", "3", "10", "true"]
+questions = ["1: How Many States Are There in The United States of America? ", "2: What Sport Does Lebron James Play? ",
+              "3: What is the Biggest Ocean? (Don't include the word Ocean) ", "4: How Many Legs Does a Spider Have? ",
+             "5: What do Caterpillars Turn Into? "]
+answers = ["50", "basketball", "pacific", "8", "butterfly"]
 
 print("Welcome to the Trivia Quiz! ")
 
@@ -11,7 +13,7 @@ while choice not in ["1", "2", "3", "4", "5"]:
 def run_quiz(num_questions):
     score = 0
     for i in range(num_questions):
-        print("Use all lowercase letters")
+        print("Use All Lowercase Letters For Your Answer")
         guess = input(questions[i])
         if guess == answers[i]:
             print("Correct!")
@@ -19,10 +21,6 @@ def run_quiz(num_questions):
         else:
             print("Wrong. The answer is " + answers[i])
     return score
-
-
-
-
 total = int(choice)
 final_score = run_quiz(total)
 print("You got " + str(final_score) + " out of " + str(total))
