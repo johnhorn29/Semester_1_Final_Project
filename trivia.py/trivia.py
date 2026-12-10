@@ -1,8 +1,8 @@
 
-questions = ["What is your real first name? ", "What is the name of our cat? ", "How many kids do you have? ","Out of 10, How much does your son love you? ","True or False: You work at home. "]
+questions = ["What is your real first name? ", "What is the name of our cat? ", "How many kids do you have? ", "Out of 10, How much does your son love you? ", "True or False: You work at home. "]
 answers = ["tracy", "charlie", "3", "10", "true"]
 
-print("Welcome to the Trivia Quiz!")
+print("Welcome to the Trivia Quiz! ")
 
 choice = input("How many questions (1-5)? ")
 while choice not in ["1", "2", "3", "4", "5"]:
